@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/dcenhance/dcext/main/assets/CSM.png",
-    "fileHash": "sha256-32f77bec79e12acf952d8f34052603c78b22ae4ecc89ed15ad6c9f1a5333fb9c",
+    "fileHash": "sha256-92b37ee17865ce0e9999c070ad020234a6ad5fee8cde6925001694aa7c4b29f7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 4228224,
+    "fileSize": 4257850,
     "status": 1,
     "language": "en",
     "authors": [
@@ -13,20 +13,20 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 959,
-    "versionCode": 959,
-    "versionInt": 959,
+    "version": 966,
+    "versionCode": 966,
+    "versionInt": 966,
     "internalName": "CSMProvider",
     "description": "CSM - UI customization plugin for CloudStream",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/CSMProvider.cs3",
     "name": "CSM",
-    "sha256": "32f77bec79e12acf952d8f34052603c78b22ae4ecc89ed15ad6c9f1a5333fb9c"
+    "sha256": "92b37ee17865ce0e9999c070ad020234a6ad5fee8cde6925001694aa7c4b29f7"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 111585,
+    "fileSize": 120257,
     "status": 1,
     "language": "de",
     "authors": [
@@ -36,15 +36,15 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 28,
+    "version": 29,
     "internalName": "AniworldProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/AniworldProvider.cs3",
     "name": "Aniworld",
     "description": "German anime streaming from aniworld.to",
-    "fileHash": "sha256-27bcc5f6a68c2800b4752f45faa0a5428a5bd7fc853a7c1175984c23c20c5faf",
-    "versionCode": 28,
-    "versionInt": 28,
-    "sha256": "27bcc5f6a68c2800b4752f45faa0a5428a5bd7fc853a7c1175984c23c20c5faf"
+    "fileHash": "sha256-152d0aee0e9e2d658c72e14c21f67e88b7c16981e31e80a447e2a5384e09901c",
+    "versionCode": 29,
+    "versionInt": 29,
+    "sha256": "152d0aee0e9e2d658c72e14c21f67e88b7c16981e31e80a447e2a5384e09901c"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",

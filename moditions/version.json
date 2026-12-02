@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.959",
-  "latestVersion": "1.0.959",
-  "versionCode": 959,
-  "changelog": "Animations: Animation Strength now shows exact slider steps and preserves the saved value when Apply is pressed without changing the slider.",
+  "versionName": "1.0.966",
+  "latestVersion": "1.0.966",
+  "versionCode": 966,
+  "changelog": "Hub Search opens Exit Confirmation in Interactions, and the picker identifies the saved CSM Home fallback. Unchanged confirmations preserve Scheduled Theme presets and start times, App Font and its custom path, Custom Player Speeds, Queue & Retry, and the custom downloader package. Priority Threshold declines an outdated change when its setting or required switches have changed.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/CSMProvider.cs3",
-  "releaseDate": "2026-11-24",
+  "releaseDate": "2026-11-26",
   "isRequired": false,
-  "message": "CSM 1.0.959",
-  "sha256": "32f77bec79e12acf952d8f34052603c78b22ae4ecc89ed15ad6c9f1a5333fb9c"
+  "message": "CSM 1.0.966",
+  "sha256": "92b37ee17865ce0e9999c070ad020234a6ad5fee8cde6925001694aa7c4b29f7"
 }
