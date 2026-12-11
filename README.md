@@ -1,62 +1,60 @@
-<div align="center">
+<p align="center">
+  <img src="assets/CSM.png" width="96" height="96" alt="CSM logo">
+</p>
 
-# dcext
+# CSM
 
-<img src="assets/CS3M.png" width="100" alt="CSM extension icon">
+**Customize CloudStream’s player, layout, and everyday controls.** CSM is a CloudStream extension for Android phones, tablets, and TV devices. It adds options inside CloudStream; it is not a standalone app or a streaming catalog.
 
-**CloudStream extensions — stable channel**
+[Install](#install) · [What CSM adds](#what-csm-adds) · [Choose a channel](#choose-a-channel) · [Troubleshooting](#troubleshooting)
 
-[![CloudStream](https://img.shields.io/badge/CloudStream-4.x-purple?style=flat-square)](https://github.com/recloudstream/cloudstream)
-[![Channel](https://img.shields.io/badge/channel-stable-green?style=flat-square)](https://raw.githubusercontent.com/dcenhance/dcext/main/repo.json)
+> **Main channel (`main`)** — Recommended for everyday use. This branch carries the public CSM release channel.
 
-</div>
+## Install
 
-## Add the repository
+1. Open CloudStream. The [official CloudStream Pre-release](https://github.com/recloudstream/cloudstream/releases/tag/pre-release) is the recommended host for CSM. Some options depend on the CloudStream build or device type.
+2. Go to **Settings → Extensions → Add repository**. Paste this URL and confirm:
 
-### Stable — recommended
+   ```text
+   https://raw.githubusercontent.com/dcenhance/dcext/main/repo.json
+   ```
 
-```text
-https://raw.githubusercontent.com/dcenhance/dcext/main/repo.json
-```
+3. Open **dcext** in Extensions and install **CSM**.
+4. Open **CSM** from CloudStream Settings. If the entry is missing, use the gear next to the installed extension. In **CSM → System**, turn on **Enable CSM**, then use the hub search to find the options you want.
 
-### Development — testing builds
+[Repository manifest](repo.json) · [Extension catalog](plugins.json) · [CSM version and release notes](moditions/version.json) · [Download `.cs3`](https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/CSMProvider.cs3)
 
-```text
-https://raw.githubusercontent.com/dcenhance/dcext/dev/repo.json
-```
+Installing through the repository is the usual setup. The `.cs3` link is the extension package, not the URL to paste into **Add repository**.
 
-In CloudStream, open **Settings → Extensions → Add Repository**, paste one URL, and confirm.
+## What CSM adds
 
-> CSM Stable and CSM Dev use the same internal plugin identity. Choose one channel; do not install both simultaneously. Returning from a newer Dev build to an older Stable build may require uninstalling CSM first.
+| Area | Examples |
+| --- | --- |
+| **Player** | Custom playback speeds, seek controls, and scene bookmarks. |
+| **Appearance & navigation** | Theme and font options, home and navigation tweaks, and layouts for tablets and TV. |
+| **Sources & downloads** | Provider preferences and controls for downloads, queues, and retries. |
+| **Extras** | Optional Discord Rich Presence and settings sync. |
 
-## Channels
+CSM settings are searchable. Start with one change at a time; TV, phone, and tablet may expose different controls. Other extensions in dcext install separately. See the [extension catalog](plugins.json) for the actual entries on this branch.
 
-- **Stable (`main`)** — tested public releases under the name **CSM**.
-- **Development (`dev`)** — preview builds under the name **CSM Dev**. Features may change or break.
+## Choose a channel
 
-## Included extensions
+| Channel | Extension name | Choose it for |
+| --- | --- | --- |
+| **Main** · this branch | CSM | Recommended for everyday use. |
+| [Dev](https://github.com/dcenhance/dcext/blob/dev/README.md) | CSM Dev | Try changes early and report regressions. |
 
-- **CSM** — CloudStream customization, player tools, Discord integration, downloads, profiles, navigation, appearance, and Android TV support.
-- **Aniworld**
-- **Kool Live TV**
-- **Kool VOD**
-- **S.to Serienstream / s.to**
-- **Filmpalast**
-- **Wayback Machine**
-- **YouTube**
-- **PeerTube**
-- **Serienjunkies**
-- **Source Health**
-- **Cine.to**
-- **Kinox**
+**CloudStream Pre-release and CSM Dev are not the same thing.** CloudStream Pre-release is the host app; Main and Dev are channels for the CSM extension. Either CSM channel can be used with the recommended host.
 
-The repository manifests are the authoritative source for current versions and availability.
+CSM and CSM Dev share the same plugin identity. Choose **one** CSM channel rather than installing both. Before switching, use **CSM → System → Backup & restore** if you want to keep your settings. If CloudStream won’t replace a newer build with an older one, uninstall the current CSM extension, then install from the target repository. Use that channel’s release notes to see the version it currently offers.
 
-## Requirements
+## Troubleshooting
 
-- CloudStream 4.x
-- Android 5.0 or newer; individual features can require a newer Android version
+- **CSM is installed, but nothing changed:** Open CSM via the extension’s gear, check **System → Enable CSM**, and verify the individual option is on. If the settings entry is missing after installing or updating, fully restart CloudStream.
+- **The repository won’t open:** Check that you pasted the `repo.json` URL from the correct channel, not the `plugins.json` catalog or `.cs3` download.
+- **An option is missing or behaves differently:** Record your CloudStream build and device type. If you’re on CloudStream Stable or a fork, try the [official Pre-release](https://github.com/recloudstream/cloudstream/releases/tag/pre-release) before reporting a compatibility problem.
+- **A source fails to load:** Say which provider failed and whether the same action works with CSM turned off. This helps distinguish a provider problem from a CSM issue.
 
-## Support
+## Report an issue
 
-[Report an issue](https://github.com/dcenhance/dcext/issues)
+[Open a GitHub issue](https://github.com/dcenhance/dcext/issues) with your **CSM channel and version**, **CloudStream version/build**, **Android version and device type**, plus the steps to reproduce it. Include a screenshot or a short, redacted log if it helps. Never post account tokens, cookies, or private source URLs.
