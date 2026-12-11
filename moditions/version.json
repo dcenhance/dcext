@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.967",
-  "latestVersion": "1.0.967",
-  "versionCode": 967,
-  "changelog": "Extension Monitoring lists registered plugins, offers manual provider checks and can observe search counts for five minutes when you opt in. A compact hub tip replaces the welcome dialog. Improved player controls, bookmarks, library filters, downloads, update handling and settings search. Native Auto Skip takes priority where supported.",
+  "versionName": "1.0.968",
+  "latestVersion": "1.0.968",
+  "versionCode": 968,
+  "changelog": "All new tools are opt-in. System: enable local Settings history for up to 25 snapshots, or start a five-minute Intelligence or activity session in Extension Monitoring. Sources: Smart Continuity helps review mirror changes and transfer time for matching episodes. Home: improved thumbnail blur keeps your existing choice; hiding episode text is separate. Restart CloudStream after updating. Spoilers can appear while a plugin reloads.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CSMProvider.cs3",
   "releaseDate": "2026-12-11",
   "isRequired": false,
-  "message": "CSM 1.0.967",
-  "sha256": "bd3cc9c900cd04e742580722781f92343b0b056f07dcb1e5c503eb1a2792436c"
+  "message": "CSM 1.0.968",
+  "sha256": "95b47869a625e12cdf44f88c457513cef05d2697335b5c37e4cd094a56029fd4"
 }
