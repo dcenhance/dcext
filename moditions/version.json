@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.968",
-  "latestVersion": "1.0.968",
-  "versionCode": 968,
-  "changelog": "All new tools are opt-in. System: enable local Settings history for up to 25 snapshots, or start a five-minute Intelligence or activity session in Extension Monitoring. Sources: Smart Continuity helps review mirror changes and transfer time for matching episodes. Home: improved thumbnail blur keeps your existing choice; hiding episode text is separate. Restart CloudStream after updating. Spoilers can appear while a plugin reloads.",
+  "versionName": "1.0.969",
+  "latestVersion": "1.0.969",
+  "versionCode": 969,
+  "changelog": "Settings: find options using multiple words, paths or German terms. Search results highlight their targets and improve remote focus. Existing menus and opt-ins stay in place.\nUpdates: follow download, verification and installation, retry a failed check and compare provider builds with CloudStream records. Cached results cannot start an update.\nPlayer: improved subtitle language matching and manual track selection. Smart Continuity leaves native source recovery in control.\nHome and Library: grouped search highlights and filter previews. Handoff Queue identifies requests by number rather than title.\nAlso improved: theme reset and undo, TV keyboard selection, download retries, notification expiry, Watch Party timing and opt-in extension diagnostics. Restart CloudStream to load this build. Device behavior has not been independently tested.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CSMProvider.cs3",
-  "releaseDate": "2026-12-11",
+  "releaseDate": "2026-12-14",
   "isRequired": false,
-  "message": "CSM 1.0.968",
-  "sha256": "95b47869a625e12cdf44f88c457513cef05d2697335b5c37e4cd094a56029fd4"
+  "message": "CSM 1.0.969",
+  "sha256": "23381851690968950c9d1f97689324a4c43c139646bf582b1c3897b838d0bd15"
 }
