@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.971",
-  "latestVersion": "1.0.971",
-  "versionCode": 971,
-  "changelog": "Feature Review: Only the current open dialog can accept a choice once. Repeated searches reuse the feature index, and clearing the search and filter refreshes the list once. Check the feature name before saving if the list changed during input.\nLibrary: Missing or negative progress no longer counts as zero watched episodes. The filter preview shows how many loaded titles it keeps because their type or progress is unknown.\nPlayer: Selected Media3 fallback tracks say that tapping refreshes the panel. Subtitle style information distinguishes a missing view from unconfirmed player control.\nSettings: History rechecks the reviewed state when the list opens, flags clock issues and explains excluded settings without showing raw values. Downloader counts include multi-thread apps. Area counts reuse definitions, not saved values.\nExtension Monitor keeps the error filter on refresh, clears stale details and distinguishes a missing catalogue section from a request that returned no response.\nDialog spacing and scrollable title sizing have been adjusted. Menus and opt-ins are unchanged. Restart CloudStream to load this update. No device testing was performed.",
+  "versionName": "1.0.973",
+  "latestVersion": "1.0.973",
+  "versionCode": 973,
+  "changelog": "Search & typing \u00b7 Try \u201cCSM Injected Keyboard\u201d or \u201cCSM Tastatur\u201d in settings. The open CSM keyboard does less work on simple edits. This does not fix a missing keyboard at startup.\nDiscord \u00b7 The account card groups your profile details and separates sign-out from activity sharing. In Watching and Idle, switch the local preview to field lengths. Nothing is posted by the preview.\nLibrary \u00b7 Preview how many loaded entries in the current tab would appear or disappear. Undo all edits restores the choices you opened the dialog with, even after a reset.\nTracks & markers \u00b7 With Quick Actions enabled, see the chapter count and the type, time range and duration of the first eight available chapters.\nPlayer \u00b7 Review custom speeds four at a time before saving. Before starting a sleep timer, check its local time window and what happens when it ends.\nSources \u00b7 In Priority Mode preview, choose \u201cExplain scores and ties\u201d to see how preferences affect the top match when comparing labels.\nDownloads \u00b7 Filter downloaders by type or capability. Optionally include catalog entries that Android did not report as installed.\nSync & Sharing \u00b7 Compare a settings draft with your starting choices to see which actions would become available. The preview does not save or send anything.\nNavigation & accessibility \u00b7 Fine-tune icon colors with RGB sliders. With touch exploration detected, CSM skips its settings row and dialog entrance effects and the search highlight pulse.\nNotifications \u00b7 Find dismissed IDs by exact or partial text. With three or more pages, jump to the first or last page.\nExtension Monitoring \u00b7 Filter observed activity by stage and show only errors. Activity, search comparison and Stop are separate commands so a delayed Stop cannot start observation.\nAfter updating \u00b7 Restart CloudStream to load this build. Compatibility was checked statically, not on a device.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CSMProvider.cs3",
   "releaseDate": "2026-12-15",
   "isRequired": false,
-  "message": "CSM 1.0.971",
-  "sha256": "f6456757a78562c024130c0559e794dcd1321b2b1ac113057df69c11c0ba78a6"
+  "message": "CSM 1.0.973",
+  "sha256": "5624a2166324ba2403f4e23b8f1a72ed30598015890bf97f13fdbbc1acf6f686"
 }
