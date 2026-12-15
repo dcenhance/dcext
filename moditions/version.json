@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.970",
-  "latestVersion": "1.0.970",
-  "versionCode": 970,
-  "changelog": "Player: The equalizer reads the current Media3 audio session. Zoom setup handles invalid saved values, forward seeks avoid overflow, and Tracks & markers distinguishes recaps, credits and previews.\nDownloads: The queue stops retrying requests blocked before launch. A long press points to settings if the selected downloader changed.\nSync & Sharing explains when a player is missing and distinguishes a saved TV receiver setting from a verified connection. The local Discord preview no longer substitutes sample times for missing playback data and handles pause and resume more accurately.\nHome refreshes avatar crops when the source changes. Watch Party can show the same welcome notice again on a new connection. Short labels keep paired characters intact.\nAlso updated: source ranking, settings search, icon drawing, log formatting and local diagnostic report reads. Menus and opt-ins are unchanged. Restart CloudStream to load this update. Device behavior has not been independently tested.",
+  "versionName": "1.0.971",
+  "latestVersion": "1.0.971",
+  "versionCode": 971,
+  "changelog": "Feature Review: Only the current open dialog can accept a choice once. Repeated searches reuse the feature index, and clearing the search and filter refreshes the list once. Check the feature name before saving if the list changed during input.\nLibrary: Missing or negative progress no longer counts as zero watched episodes. The filter preview shows how many loaded titles it keeps because their type or progress is unknown.\nPlayer: Selected Media3 fallback tracks say that tapping refreshes the panel. Subtitle style information distinguishes a missing view from unconfirmed player control.\nSettings: History rechecks the reviewed state when the list opens, flags clock issues and explains excluded settings without showing raw values. Downloader counts include multi-thread apps. Area counts reuse definitions, not saved values.\nExtension Monitor keeps the error filter on refresh, clears stale details and distinguishes a missing catalogue section from a request that returned no response.\nDialog spacing and scrollable title sizing have been adjusted. Menus and opt-ins are unchanged. Restart CloudStream to load this update. No device testing was performed.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CSMProvider.cs3",
   "releaseDate": "2026-12-15",
   "isRequired": false,
-  "message": "CSM 1.0.970",
-  "sha256": "6fda968c4ae875013bb62f012b9e9811a99ca6c355746043fb0931b34d72b25d"
+  "message": "CSM 1.0.971",
+  "sha256": "f6456757a78562c024130c0559e794dcd1321b2b1ac113057df69c11c0ba78a6"
 }
