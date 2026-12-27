@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.968",
-  "latestVersion": "1.0.968",
-  "versionCode": 968,
-  "changelog": "All new tools are opt-in. System: enable local Settings history for up to 25 snapshots, or start a five-minute Intelligence or activity session in Extension Monitoring. Sources: Smart Continuity helps review mirror changes and transfer time for matching episodes. Home: improved thumbnail blur keeps your existing choice; hiding episode text is separate. Restart CloudStream after updating. Spoilers can appear while a plugin reloads.",
+  "versionName": "1.0.974",
+  "latestVersion": "1.0.974",
+  "versionCode": 974,
+  "changelog": "Startup badge: a brief folded cloud and star next to CSM Loaded on the existing opt-in notice; no extra delay.\nLonger initialization with the badge enabled: the cloud replaces rotating rings. Four segments show completed stages and remain static under Reduce Motion.\nEligible updates show the running version on a small cloud panel instead of full-page fire.\nThe Hub pairs its title with a one-shot cloud stamp where space and motion settings permit. The search action has its own visual target.\nTile grid shows active counts. Tile and compact layouts surface Needs setup for affected areas.\nConnected groups in the classic list and shared settings pages use rounded outer edges and marked headings. On pure-black backgrounds, they stay black with fine outlines.\nThe settings search field shows focus and a contrasting caret. Local empty searches offer a recovery hint.\nSelected list values are distinct from help text. Slider readouts respond to focus; switch thumb color follows contrast against the active track.\nHorizontal and grid selection marks, a vertical sidebar marker and a separate focus outline for area navigation, including picker and stepper controls.\nCSM dialog actions distinguish filled primary and outlined secondary buttons with independent focus feedback.\nChecked entries use different marks for single and multiple choices. Inputs use an accent for focus.\nThe repository sheet separates title and version; its resource layout gives Reset and Save equal space and a focus outline to the option rows.\nThe updater separates running version and channel from live progress. Warnings stand apart from release notes.\nQuick Actions distinguish focus from the selected speed, grouping speeds above other actions. The tracks and markers panel also has a focus outline.\nOpen CSM keyboard: centered letters without repeated glyphs, focus without zoom, and a compact command row. No change to initial activation.\nSelf-test dashboard stacks commands when space is tight. Controls and results have separate scrolling, with emphasized result headings.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/CSMProvider.cs3",
-  "releaseDate": "2026-12-11",
+  "releaseDate": "2026-12-27",
   "isRequired": false,
-  "message": "CSM 1.0.968",
-  "sha256": "95b47869a625e12cdf44f88c457513cef05d2697335b5c37e4cd094a56029fd4"
+  "message": "CSM 1.0.974",
+  "sha256": "642c46015929c90df79db927f4c1d4d73b763ce21ff8e823f9626c548f8e1c8f"
 }
