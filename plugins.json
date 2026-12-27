@@ -26,7 +26,7 @@
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 120257,
+    "fileSize": 125677,
     "status": 1,
     "language": "de",
     "authors": [
@@ -36,15 +36,15 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 29,
+    "version": 31,
     "internalName": "AniworldProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/AniworldProvider.cs3",
     "name": "Aniworld",
     "description": "German anime streaming from aniworld.to",
-    "fileHash": "sha256-152d0aee0e9e2d658c72e14c21f67e88b7c16981e31e80a447e2a5384e09901c",
-    "versionCode": 29,
-    "versionInt": 29,
-    "sha256": "152d0aee0e9e2d658c72e14c21f67e88b7c16981e31e80a447e2a5384e09901c"
+    "fileHash": "sha256-c777ec44f23066f6dc5174ded9e190236a5e4520f66f5a1695f1f73b9e4aaf2a",
+    "versionCode": 31,
+    "versionInt": 31,
+    "sha256": "c777ec44f23066f6dc5174ded9e190236a5e4520f66f5a1695f1f73b9e4aaf2a"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
@@ -97,7 +97,7 @@
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 56961,
+    "fileSize": 68782,
     "status": 1,
     "language": "de",
     "authors": [
@@ -106,21 +106,21 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 30,
+    "version": 31,
     "internalName": "SerienstreamProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/SerienstreamProvider.cs3",
     "name": "S.to Serienstream",
     "description": "S.to - Serien & Staffeln online streamen. VOE Hoster.",
-    "fileHash": "sha256-b6a72717e4f00c29609e7df79a265017df9cd531fefc71ee36650de99df1df96",
-    "versionCode": 30,
-    "versionInt": 30,
-    "sha256": "b6a72717e4f00c29609e7df79a265017df9cd531fefc71ee36650de99df1df96"
+    "fileHash": "sha256-199f2fed9adfaa920b80c23dd6ae3b898f61e95a8693cb922626415b806de149",
+    "versionCode": 31,
+    "versionInt": 31,
+    "sha256": "199f2fed9adfaa920b80c23dd6ae3b898f61e95a8693cb922626415b806de149"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 61675,
+    "fileSize": 73213,
     "status": 1,
     "language": "de",
     "authors": [
@@ -130,15 +130,15 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 24,
+    "version": 25,
     "internalName": "FilmpalastProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/FilmpalastProvider.cs3",
     "name": "Filmpalast",
     "description": "Filmpalast.to - Filme & Serien kostenlos. VOE, Vidara, Vidsonic, FlyFile.",
-    "fileHash": "sha256-89256f7213fbb06a99b5248017441fc055565603ced660ea80ff2b3ac3148fcb",
-    "versionCode": 24,
-    "versionInt": 24,
-    "sha256": "89256f7213fbb06a99b5248017441fc055565603ced660ea80ff2b3ac3148fcb"
+    "fileHash": "sha256-5934e671e4c44ea4cf88a235e129e30374b2b3fc2db1fb433af241cdffff45bf",
+    "versionCode": 25,
+    "versionInt": 25,
+    "sha256": "5934e671e4c44ea4cf88a235e129e30374b2b3fc2db1fb433af241cdffff45bf"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
@@ -350,10 +350,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
-    "fileHash": "sha256-e5749bc0798645160cb1a82d1c418f2133c85a9a10c8624ed93c017e0673937d",
+    "fileHash": "sha256-5b1c1af68e441ea4212cfcee60f3cad98877e863f28336c7ac6053b6900b12a1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 30373,
+    "fileSize": 42850,
     "status": 1,
     "language": "de",
     "authors": [
@@ -362,14 +362,14 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 2,
-    "versionCode": 2,
-    "versionInt": 2,
+    "version": 3,
+    "versionCode": 3,
+    "versionInt": 3,
     "internalName": "IptvOrgProvider",
     "description": "IPTV-org Deutschland \u2013 frei empfangbare deutsche Live-TV-Kan\u00e4le (Landes- und Sprachliste) mit direktem HLS-Stream. Quelle: iptv-org.github.io.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/main/plugins/IptvOrgProvider.cs3",
     "name": "IPTV-org Deutschland",
-    "sha256": "e5749bc0798645160cb1a82d1c418f2133c85a9a10c8624ed93c017e0673937d"
+    "sha256": "5b1c1af68e441ea4212cfcee60f3cad98877e863f28336c7ac6053b6900b12a1"
   },
   {
     "iconUrl": "https://kinoger.com/favicon.ico",
