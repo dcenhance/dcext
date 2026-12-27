@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/assets/CSM.png",
-    "fileHash": "sha256-5624a2166324ba2403f4e23b8f1a72ed30598015890bf97f13fdbbc1acf6f686",
+    "fileHash": "sha256-642c46015929c90df79db927f4c1d4d73b763ce21ff8e823f9626c548f8e1c8f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 4542323,
+    "fileSize": 4566518,
     "status": 1,
     "language": "en",
     "authors": [
@@ -13,14 +13,14 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 973,
-    "versionCode": 973,
-    "versionInt": 973,
+    "version": 974,
+    "versionCode": 974,
+    "versionInt": 974,
     "internalName": "CSMProvider",
     "description": "CSM - UI customization plugin for CloudStream",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CSMProvider.cs3",
     "name": "CSM Dev",
-    "sha256": "5624a2166324ba2403f4e23b8f1a72ed30598015890bf97f13fdbbc1acf6f686"
+    "sha256": "642c46015929c90df79db927f4c1d4d73b763ce21ff8e823f9626c548f8e1c8f"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
