@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.975",
-  "latestVersion": "1.0.975",
-  "versionCode": 975,
-  "changelog": "With Startup badge enabled, longer loads show the CSM wordmark above a thin line that advances with completed stages. The mark also appears on wider Hub headers.\nThe one-time Hub update notice pairs the running version with the CSM wordmark in a smaller panel.\nTile grid aligns icons and category topics to the start, with setup reminders on a separate line.\nCompact list shows enabled counts for active areas. A shared setting counts once in each area that lists it and only once in the overall total.\nDashboard and Split cards show enabled counts below the description, without badges.\nThe welcome tip sits directly on the Hub page with a separate dismiss button.\nSelected list values now appear as text below the title, separate from help and requirements.\nSection headings and descriptions share a left or right starting edge without decorative bars.\nSystem > Dev tools > Feature readiness shows recorded injection steps, failures and slow steps at opening.\nCompare retained average times and call counts by label in Feature readiness. Identical labels are grouped across phases.\nSee the phase and step label of the last recorded injection failure without its exception message.\nThe readiness estimate now shows how many distinct features have recorded runs, apart from the developer index.\nBlocked entries appear first within each area. Readiness estimates and recorded success rates are labeled separately.\nCopy Summary uses the displayed settings snapshot and includes disabled counts.",
+  "versionName": "1.0.976",
+  "latestVersion": "1.0.976",
+  "versionCode": 976,
+  "changelog": "The startup artwork, wide Hub header and update notice now match the menu icon: the letters CS inside a suitcase.\nCS Manager no longer offers or intercepts episode selection. Use CloudStream\u2019s own episode list when available, even if the old switch was on. File import previews now compare setting types and reject conflicting CSM sections.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CSMProvider.cs3",
-  "releaseDate": "2026-12-27",
+  "releaseDate": "2026-12-28",
   "isRequired": false,
-  "message": "CSM 1.0.975",
-  "sha256": "cada1ae9ace93acac4cee21e79ba4aada74a823acbdf963da0b3e515ead96323"
+  "message": "CSM 1.0.976",
+  "sha256": "da92aa6691c73315fdb54cfcdd99816616d13448e033ecdbdbd16a0a1326a70e"
 }
