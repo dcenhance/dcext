@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.976",
-  "latestVersion": "1.0.976",
-  "versionCode": 976,
-  "changelog": "The startup artwork, wide Hub header and update notice now match the menu icon: the letters CS inside a suitcase.\nCS Manager no longer offers or intercepts episode selection. Use CloudStream\u2019s own episode list when available, even if the old switch was on. File import previews now compare setting types and reject conflicting CSM sections.",
+  "versionName": "1.0.977",
+  "latestVersion": "1.0.977",
+  "versionCode": 977,
+  "changelog": "Search a settings area with \u201cPlayer: speed\u201d and see how many results each group has. Switch back to all areas without retyping. For a single word with two letters swapped, try the suggested spelling.\nRemove individual recent searches, find more settings using German terms, and avoid opening settings that are no longer available from an old result.",
   "minCloudstreamVersion": 1,
   "downloadUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CSMProvider.cs3",
-  "releaseDate": "2026-12-28",
+  "releaseDate": "2026-12-31",
   "isRequired": false,
-  "message": "CSM 1.0.976",
-  "sha256": "da92aa6691c73315fdb54cfcdd99816616d13448e033ecdbdbd16a0a1326a70e"
+  "message": "CSM 1.0.977",
+  "sha256": "147a6720a0f715395eda2e569714769a53c907e9cb24bc158a69d4b19349d23a"
 }
