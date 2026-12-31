@@ -26,7 +26,7 @@
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 125677,
+    "fileSize": 129786,
     "status": 1,
     "language": "de",
     "authors": [
@@ -36,21 +36,21 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 31,
+    "version": 32,
     "internalName": "AniworldProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/AniworldProvider.cs3",
     "name": "Aniworld",
     "description": "German anime streaming from aniworld.to",
-    "fileHash": "sha256-c777ec44f23066f6dc5174ded9e190236a5e4520f66f5a1695f1f73b9e4aaf2a",
-    "versionCode": 31,
-    "versionInt": 31,
-    "sha256": "c777ec44f23066f6dc5174ded9e190236a5e4520f66f5a1695f1f73b9e4aaf2a"
+    "fileHash": "sha256-ab7074839f4f77a7834f839586521c160a8e417d402c388c9205d0ab784e13d1",
+    "versionCode": 32,
+    "versionInt": 32,
+    "sha256": "ab7074839f4f77a7834f839586521c160a8e417d402c388c9205d0ab784e13d1"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 52348,
+    "fileSize": 60909,
     "status": 1,
     "language": "de",
     "authors": [
@@ -59,21 +59,68 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 23,
+    "version": 24,
     "internalName": "KoolLiveTVProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/KoolLiveTVProvider.cs3",
     "name": "Kool Live TV",
     "description": "Kool Live TV - current www.kool.to mediahub IPTV catalog with dynamic HLS resolve.",
-    "versionCode": 23,
-    "versionInt": 23,
-    "fileHash": "sha256-29fe765aea273be613c7644b2697d213ef40ade1aa685c7adafb855db9d8a569",
-    "sha256": "29fe765aea273be613c7644b2697d213ef40ade1aa685c7adafb855db9d8a569"
+    "versionCode": 24,
+    "versionInt": 24,
+    "fileHash": "sha256-7735418f2e7709a0b1a3b5677e01077971d098c752b009393026bc168cfe6531",
+    "sha256": "7735418f2e7709a0b1a3b5677e01077971d098c752b009393026bc168cfe6531"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 64050,
+    "fileSize": 72113,
+    "status": 1,
+    "language": "de",
+    "authors": [
+      "DC Enhancements"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 27,
+    "internalName": "KoolToProvider",
+    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/KoolToProvider.cs3",
+    "name": "Kool VOD",
+    "description": "Kool VOD - current www.kool.to mediahub catalog for German movies and TV series.",
+    "versionCode": 27,
+    "versionInt": 27,
+    "fileHash": "sha256-3b8c280965adf4c451346f9b1f01f629facb618b8481b41b0d2c2f2dab9e3e62",
+    "sha256": "3b8c280965adf4c451346f9b1f01f629facb618b8481b41b0d2c2f2dab9e3e62"
+  },
+  {
+    "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/dcenhance/dcext",
+    "fileSize": 72502,
+    "status": 1,
+    "language": "de",
+    "authors": [
+      "DC Enhancements"
+    ],
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "version": 32,
+    "internalName": "SerienstreamProvider",
+    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/SerienstreamProvider.cs3",
+    "name": "S.to Serienstream",
+    "description": "S.to - Serien & Staffeln online streamen. VOE Hoster.",
+    "fileHash": "sha256-e1dfec045f17da2c17ffc1263d7026579bfd1996cb195bb6b1e76f45b22e23c0",
+    "versionCode": 32,
+    "versionInt": 32,
+    "sha256": "e1dfec045f17da2c17ffc1263d7026579bfd1996cb195bb6b1e76f45b22e23c0"
+  },
+  {
+    "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/dcenhance/dcext",
+    "fileSize": 77282,
     "status": 1,
     "language": "de",
     "authors": [
@@ -84,67 +131,20 @@
       "TvSeries"
     ],
     "version": 26,
-    "internalName": "KoolToProvider",
-    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/KoolToProvider.cs3",
-    "name": "Kool VOD",
-    "description": "Kool VOD - current www.kool.to mediahub catalog for German movies and TV series.",
-    "versionCode": 26,
-    "versionInt": 26,
-    "fileHash": "sha256-d16106654b4dc8f3239c1a26868f5a33b7760706876a09f3269a4e424594c887",
-    "sha256": "d16106654b4dc8f3239c1a26868f5a33b7760706876a09f3269a4e424594c887"
-  },
-  {
-    "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 68782,
-    "status": 1,
-    "language": "de",
-    "authors": [
-      "DC Enhancements"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 31,
-    "internalName": "SerienstreamProvider",
-    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/SerienstreamProvider.cs3",
-    "name": "S.to Serienstream",
-    "description": "S.to - Serien & Staffeln online streamen. VOE Hoster.",
-    "fileHash": "sha256-199f2fed9adfaa920b80c23dd6ae3b898f61e95a8693cb922626415b806de149",
-    "versionCode": 31,
-    "versionInt": 31,
-    "sha256": "199f2fed9adfaa920b80c23dd6ae3b898f61e95a8693cb922626415b806de149"
-  },
-  {
-    "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 73213,
-    "status": 1,
-    "language": "de",
-    "authors": [
-      "DC Enhancements"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 25,
     "internalName": "FilmpalastProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/FilmpalastProvider.cs3",
     "name": "Filmpalast",
     "description": "Filmpalast.to - Filme & Serien kostenlos. VOE, Vidara, Vidsonic, FlyFile.",
-    "fileHash": "sha256-5934e671e4c44ea4cf88a235e129e30374b2b3fc2db1fb433af241cdffff45bf",
-    "versionCode": 25,
-    "versionInt": 25,
-    "sha256": "5934e671e4c44ea4cf88a235e129e30374b2b3fc2db1fb433af241cdffff45bf"
+    "fileHash": "sha256-aae6136c7c9cde0e1bad4700274a21ea4e1b22a109be7882bf9230c43d730969",
+    "versionCode": 26,
+    "versionInt": 26,
+    "sha256": "aae6136c7c9cde0e1bad4700274a21ea4e1b22a109be7882bf9230c43d730969"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 28557,
+    "fileSize": 37012,
     "status": 1,
     "language": "en",
     "authors": [
@@ -153,21 +153,21 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "WaybackMachineProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/WaybackMachineProvider.cs3",
     "name": "Wayback Machine",
     "description": "Browse and open archived web snapshots from the Internet Archive Wayback Machine",
-    "fileHash": "sha256-84b037c066ee1cc649e4bdf8d15ed6ae8d279f0e1f1906045cb3d8dd0f52ea06",
-    "versionCode": 10,
-    "versionInt": 10,
-    "sha256": "84b037c066ee1cc649e4bdf8d15ed6ae8d279f0e1f1906045cb3d8dd0f52ea06"
+    "fileHash": "sha256-37734f1247c50c61bc94a9fdf9b3e6dbef8deaa54731367c4ce7b7cb94237fd4",
+    "versionCode": 11,
+    "versionInt": 11,
+    "sha256": "37734f1247c50c61bc94a9fdf9b3e6dbef8deaa54731367c4ce7b7cb94237fd4"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 27043,
+    "fileSize": 44157,
     "status": 1,
     "language": "en",
     "authors": [
@@ -176,21 +176,21 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 10,
+    "version": 12,
     "internalName": "YouTubeProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/YouTubeProvider.cs3",
     "name": "YouTube",
-    "description": "Search and play public YouTube videos without signing in",
-    "fileHash": "sha256-7f8aeb19154a05c1acfd4ed49fce8c7e13b3a51322fed8ad08b0216d75cc8bb2",
-    "versionCode": 10,
-    "versionInt": 10,
-    "sha256": "7f8aeb19154a05c1acfd4ed49fce8c7e13b3a51322fed8ad08b0216d75cc8bb2"
+    "description": "Search public YouTube videos. Playback requires YouTube access and a compatible player; sign-in may be required.",
+    "fileHash": "sha256-2e5c2eead82a199b67b6d1711c1b763d29a69a4ffb6a6b00edcc8c7ab5d440a8",
+    "versionCode": 12,
+    "versionInt": 12,
+    "sha256": "2e5c2eead82a199b67b6d1711c1b763d29a69a4ffb6a6b00edcc8c7ab5d440a8"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 28399,
+    "fileSize": 37709,
     "status": 1,
     "language": "en",
     "authors": [
@@ -199,22 +199,22 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "PeerTubeProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/PeerTubeProvider.cs3",
     "name": "PeerTube",
     "description": "Browse and play public videos from federated PeerTube instances",
-    "fileHash": "sha256-3920b7bd67b3e7b234fcafb65afa7d21b520a5dda1d943004fd2f13e1c359249",
-    "versionCode": 10,
-    "versionInt": 10,
-    "sha256": "3920b7bd67b3e7b234fcafb65afa7d21b520a5dda1d943004fd2f13e1c359249"
+    "fileHash": "sha256-740de12826d5990af94362aba264810ffc4db09bfcb9824480ba11428795ae9c",
+    "versionCode": 11,
+    "versionInt": 11,
+    "sha256": "740de12826d5990af94362aba264810ffc4db09bfcb9824480ba11428795ae9c"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileHash": "sha256-c318dc264ad5bbade35242d753db6762b864f3732bae975503a391f0638d0744",
-    "fileSize": 34104,
+    "fileHash": "sha256-190ca4273ea6ffbf2e7aa4f72f1959ecb33eb3dd35ac295b9d830c338611f304",
+    "fileSize": 43003,
     "status": 1,
     "language": "de",
     "authors": [
@@ -223,21 +223,21 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 27,
-    "versionCode": 27,
-    "versionInt": 27,
+    "version": 28,
+    "versionCode": 28,
+    "versionInt": 28,
     "internalName": "SerienjunkiesProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/SerienjunkiesProvider.cs3",
     "name": "Serienjunkies",
     "description": "Public German series catalog and release metadata. Protected download links remain fail-closed.",
-    "sha256": "c318dc264ad5bbade35242d753db6762b864f3732bae975503a391f0638d0744"
+    "sha256": "190ca4273ea6ffbf2e7aa4f72f1959ecb33eb3dd35ac295b9d830c338611f304"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileHash": "sha256-8c51859def3f076a3a876225d23532741974c4d704fa0f171f440369db0ff4f1",
-    "fileSize": 32113,
+    "fileHash": "sha256-b4058491bd424cf49e67076686b4711e77af991ddd2ba9cd58648c3eb4c0adb9",
+    "fileSize": 41083,
     "status": 1,
     "language": "de",
     "authors": [
@@ -246,21 +246,21 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 4,
-    "versionCode": 4,
-    "versionInt": 4,
+    "version": 5,
+    "versionCode": 5,
+    "versionInt": 5,
     "internalName": "ProviderHealthProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/ProviderHealthProvider.cs3",
     "name": "Source Health",
     "description": "Health checker for all 26 requested source domains. Reports HTTP, redirect, shell, challenge, and timeout status.",
-    "sha256": "8c51859def3f076a3a876225d23532741974c4d704fa0f171f440369db0ff4f1"
+    "sha256": "b4058491bd424cf49e67076686b4711e77af991ddd2ba9cd58648c3eb4c0adb9"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileHash": "sha256-e1ac97df630f2994de29d38574cf5935094b0e301c9bddb957868eb24d06ad68",
-    "fileSize": 30665,
+    "fileHash": "sha256-1ce7c937f8694c17e3017e592f79d0c0a9bfa5d54213097f71802ec45117043e",
+    "fileSize": 39179,
     "status": 1,
     "language": "de",
     "authors": [
@@ -269,21 +269,21 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 11,
-    "versionCode": 11,
-    "versionInt": 11,
+    "version": 12,
+    "versionCode": 12,
+    "versionInt": 12,
     "internalName": "CineToProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/CineToProvider.cs3",
     "name": "Cine.to",
     "description": "German movie catalog, details and public mirror metadata. CAPTCHA-protected playback remains fail-closed.",
-    "sha256": "e1ac97df630f2994de29d38574cf5935094b0e301c9bddb957868eb24d06ad68"
+    "sha256": "1ce7c937f8694c17e3017e592f79d0c0a9bfa5d54213097f71802ec45117043e"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileHash": "sha256-212d42e08670fefd77c79f6a7888abedb57847f0bf02a09d000236dfa68e4396",
-    "fileSize": 30043,
+    "fileHash": "sha256-58cde14777bf750a84756041ee965f63226454eddc0958033fef0705c1013f63",
+    "fileSize": 38717,
     "status": 1,
     "language": "de",
     "authors": [
@@ -292,20 +292,20 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 11,
-    "versionCode": 11,
-    "versionInt": 11,
+    "version": 12,
+    "versionCode": 12,
+    "versionInt": 12,
     "internalName": "KinoxProvider",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/KinoxProvider.cs3",
     "name": "Kinox",
     "description": "German movie catalog, search, details and public mirror metadata. Verification-protected playback remains fail-closed.",
-    "sha256": "212d42e08670fefd77c79f6a7888abedb57847f0bf02a09d000236dfa68e4396"
+    "sha256": "58cde14777bf750a84756041ee965f63226454eddc0958033fef0705c1013f63"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/dcenhance/dcext/dev/assets/RetroFlash.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 183000,
+    "fileSize": 187140,
     "status": 1,
     "language": "en",
     "authors": [
@@ -314,22 +314,22 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 42,
-    "versionCode": 42,
-    "versionInt": 42,
+    "version": 43,
+    "versionCode": 43,
+    "versionInt": 43,
     "internalName": "RetroFlashProvider",
-    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/retroflash-dev/27cebbce297710a83f7f616935b96bc1bd2b91c9d867c3b58304a3c28ef1801c/RetroFlashProvider.cs3",
+    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/retroflash-dev/547b7a6fbcb0fa93eacefd9c99fd5d06f79608c94213d5c0a905179151ddebff/RetroFlashProvider.cs3",
     "name": "RetroFlash Dev (RFP)",
     "description": "The whole Flash game library - every game is downloaded on first play, then kept on the device and played offline with the open-source Ruffle runtime",
-    "fileHash": "sha256-27cebbce297710a83f7f616935b96bc1bd2b91c9d867c3b58304a3c28ef1801c",
-    "sha256": "27cebbce297710a83f7f616935b96bc1bd2b91c9d867c3b58304a3c28ef1801c"
+    "fileHash": "sha256-547b7a6fbcb0fa93eacefd9c99fd5d06f79608c94213d5c0a905179151ddebff",
+    "sha256": "547b7a6fbcb0fa93eacefd9c99fd5d06f79608c94213d5c0a905179151ddebff"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=animetoast.cc&sz=%size%",
-    "fileHash": "sha256-e779595262c7f0ac17af04ae76957c0d7ba9c6ff50e033e28a58b5d6b0922191",
+    "fileHash": "sha256-3d8a852187b1ef85177062e35b74cdb5ac6bc629a57b9bf999e801c674648b94",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 30832,
+    "fileSize": 39582,
     "status": 1,
     "language": "de",
     "authors": [
@@ -339,21 +339,21 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "AnimeToastProvider",
     "description": "AnimeToast (animetoast.cc) \u2013 deutscher Anime-Katalog (Ger Dub / Ger Sub) mit A\u2013Z-Browse, Suche und Hoster-Handoff (Voe, Filemoon, Vidmoly, Mp4Upload).",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/AnimeToastProvider.cs3",
     "name": "AnimeToast",
-    "sha256": "e779595262c7f0ac17af04ae76957c0d7ba9c6ff50e033e28a58b5d6b0922191"
+    "sha256": "3d8a852187b1ef85177062e35b74cdb5ac6bc629a57b9bf999e801c674648b94"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "fileHash": "sha256-5d07f2b0e64e0fc565bf40847af5b354b384b28dd3f1a00cd2bb095cdbc4a1b6",
+    "fileHash": "sha256-fc2be75cf00316caf6e8b134c9cd435e5d680a22e59f5860607e83c465f73350",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 40079,
+    "fileSize": 48585,
     "status": 1,
     "language": "de",
     "authors": [
@@ -362,21 +362,21 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 2,
-    "versionCode": 2,
-    "versionInt": 2,
+    "version": 3,
+    "versionCode": 3,
+    "versionInt": 3,
     "internalName": "BurningSeriesProvider",
     "description": "Burning Series (burning-series.io / .net / burningseries.ac) \u2013 deutscher Serienkatalog mit >10.000 Serien, Staffeln, Episoden, Episodentiteln und Hoster-Liste (VOE, Doodstream, Filemoon, Vidmoly). Katalog und Suche funktionieren; die Wiedergabe ist auf der Seite durch reCAPTCHA/VPN-Sperren gesch\u00fctzt und bleibt daher fail-closed.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/BurningSeriesProvider.cs3",
     "name": "Burning Series",
-    "sha256": "5d07f2b0e64e0fc565bf40847af5b354b384b28dd3f1a00cd2bb095cdbc4a1b6"
+    "sha256": "fc2be75cf00316caf6e8b134c9cd435e5d680a22e59f5860607e83c465f73350"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
-    "fileHash": "sha256-5b1c1af68e441ea4212cfcee60f3cad98877e863f28336c7ac6053b6900b12a1",
+    "fileHash": "sha256-1395ad004a0cb52b9d16e8ca11981ca06ea78a44cf18eaffb3a65f336f6dda6c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 42850,
+    "fileSize": 46792,
     "status": 1,
     "language": "de",
     "authors": [
@@ -385,21 +385,21 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 3,
-    "versionCode": 3,
-    "versionInt": 3,
+    "version": 4,
+    "versionCode": 4,
+    "versionInt": 4,
     "internalName": "IptvOrgProvider",
     "description": "IPTV-org Deutschland \u2013 frei empfangbare deutsche Live-TV-Kan\u00e4le (Landes- und Sprachliste) mit direktem HLS-Stream. Quelle: iptv-org.github.io.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/IptvOrgProvider.cs3",
     "name": "IPTV-org Deutschland",
-    "sha256": "5b1c1af68e441ea4212cfcee60f3cad98877e863f28336c7ac6053b6900b12a1"
+    "sha256": "1395ad004a0cb52b9d16e8ca11981ca06ea78a44cf18eaffb3a65f336f6dda6c"
   },
   {
     "iconUrl": "https://kinoger.com/favicon.ico",
-    "fileHash": "sha256-e3bfe02f10e842ff5d3f595db9d6d136ec2937d6274704e5f9282ede1efa221c",
+    "fileHash": "sha256-1be71f9047a30b79ad9139ecdacf9da50be1e4da739a6e7ce8df699db74585ab",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 28896,
+    "fileSize": 37741,
     "status": 1,
     "language": "de",
     "authors": [
@@ -408,44 +408,21 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 2,
-    "versionCode": 2,
-    "versionInt": 2,
+    "version": 3,
+    "versionCode": 3,
+    "versionInt": 3,
     "internalName": "KinogerProvider",
     "description": "Kinoger (kinoger.com) - deutsche Filme mit Katalog, Suche und echter Wiedergabe (MP4-Quellen der eingebetteten KVS-Player, z. B. fsst.online/incvideo). Filme only.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/KinogerProvider.cs3",
     "name": "Kinoger",
-    "sha256": "e3bfe02f10e842ff5d3f595db9d6d136ec2937d6274704e5f9282ede1efa221c"
+    "sha256": "1be71f9047a30b79ad9139ecdacf9da50be1e4da739a6e7ce8df699db74585ab"
   },
   {
     "iconUrl": "https://megakino24.com/favicon.ico",
-    "fileHash": "sha256-cbe66d04137329ea7eedf21698ca6a4cce61118bbaaf37b35cdba1bd815eab29",
+    "fileHash": "sha256-78a4f0b2cd7d633956b3e04389194b92e68e994861138c41b699dbaf59aab4f4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 25660,
-    "status": 1,
-    "language": "de",
-    "authors": [
-      "DC Enhancements"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
-    "internalName": "MegaKinoProvider",
-    "description": "MegaKino (megakino.ms \u2192 megakino24.com) - deutsche Filme mit Katalog, Suche und echter Wiedergabe \u00fcber die eingebetteten Hoster (VOE, GXPlayer). Das Portal verlangt einen kurzen Cookie-Handshake, den der Provider automatisch ausf\u00fchrt. Filme only.",
-    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/MegaKinoProvider.cs3",
-    "name": "MegaKino",
-    "sha256": "cbe66d04137329ea7eedf21698ca6a4cce61118bbaaf37b35cdba1bd815eab29"
-  },
-  {
-    "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "fileHash": "sha256-dd934070eb863fae3eb05e60943c376fc382b8edcb69194d62d6aa7ab0d15887",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 32644,
+    "fileSize": 34477,
     "status": 1,
     "language": "de",
     "authors": [
@@ -457,18 +434,41 @@
     "version": 2,
     "versionCode": 2,
     "versionInt": 2,
+    "internalName": "MegaKinoProvider",
+    "description": "MegaKino (megakino.ms \u2192 megakino24.com) - deutsche Filme mit Katalog, Suche und echter Wiedergabe \u00fcber die eingebetteten Hoster (VOE, GXPlayer). Das Portal verlangt einen kurzen Cookie-Handshake, den der Provider automatisch ausf\u00fchrt. Filme only.",
+    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/MegaKinoProvider.cs3",
+    "name": "MegaKino",
+    "sha256": "78a4f0b2cd7d633956b3e04389194b92e68e994861138c41b699dbaf59aab4f4"
+  },
+  {
+    "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
+    "fileHash": "sha256-02172be4b7208544f0fc7e3d4555ae71276d04912987cd3ca86f62b337155b18",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/dcenhance/dcext",
+    "fileSize": 41353,
+    "status": 1,
+    "language": "de",
+    "authors": [
+      "DC Enhancements"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 3,
+    "versionCode": 3,
+    "versionInt": 3,
     "internalName": "XcineProvider",
     "description": "Xcine (xcine.online) \u2013 deutscher Film-/Serienkatalog mit Kategorien, Covern, Beschreibung und Jahresangabe. Der Katalog und die komplette Filmliste (Sitemap) sind durchsuchbar; die Wiedergabe wird NICHT angeboten, weil der Player der Seite nur einen Platzhalter l\u00e4dt und der \u00bbOnline Stream\u00ab-Knopf auf Werbe-Redirects f\u00fchrt.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/XcineProvider.cs3",
     "name": "Xcine",
-    "sha256": "dd934070eb863fae3eb05e60943c376fc382b8edcb69194d62d6aa7ab0d15887"
+    "sha256": "02172be4b7208544f0fc7e3d4555ae71276d04912987cd3ca86f62b337155b18"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "fileHash": "sha256-c1ebcd1821f8f13123484da6313c30501886d3a5c602a32980c2ce6a06fd0a7a",
+    "fileHash": "sha256-9ffb5b17f8cd2b13ce4a0a1d826cd1e89d06d7987efa296ecfee3a5b1100c70e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 31068,
+    "fileSize": 39783,
     "status": 1,
     "language": "de",
     "authors": [
@@ -478,21 +478,21 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "AnimeStreamProvider",
     "description": "Anime-Stream (anime-stream.to) \u2013 deutscher Anime-Katalog mit Serien- und Film-Index, Genre-Routen, Suche, Staffeln und echten deutschen Episodenlisten (Titel, Beschreibung, Vorschaubild). Die Wiedergabe wird NICHT angeboten: jeder Episoden-Link f\u00fchrt nur auf \u00bb/secure-redirect.php\u00ab, das eine Cloudflare-Turnstile-/FingerprintJS-Menschenpr\u00fcfung zeigt; ein Quellpfad ist ohne diesen Nachweis nicht erreichbar.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/AnimeStreamProvider.cs3",
     "name": "Anime-Stream",
-    "sha256": "c1ebcd1821f8f13123484da6313c30501886d3a5c602a32980c2ce6a06fd0a7a"
+    "sha256": "9ffb5b17f8cd2b13ce4a0a1d826cd1e89d06d7987efa296ecfee3a5b1100c70e"
   },
   {
     "iconUrl": "https://dokujunkies.org/img/favicon.png",
-    "fileHash": "sha256-58099628ef1418206cec1e00ddebee0ef66ff517222da32ed610ef93d12843a0",
+    "fileHash": "sha256-c2f1eb4a6c8af1859849bb59c710a8b33b566f16fc0308d1ea619cad602ff5d8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 27807,
+    "fileSize": 36548,
     "status": 1,
     "language": "de",
     "authors": [
@@ -501,21 +501,21 @@
     "tvTypes": [
       "Documentary"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "DokuJunkiesProvider",
     "description": "DokuJunkies (dokujunkies.org) \u2013 deutscher Dokumentations-Katalog (4.500+ Dokus) mit A\u2013Z-Browse, Suche, Staffeln/Folgen und Release-Metadaten (Hoster, Qualit\u00e4t, Sprache). Die eigentlichen Download-/Stream-Links liegen hinter dem gesch\u00fctzten Flow der Seite und werden deshalb nicht aufgel\u00f6st.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/DokuJunkiesProvider.cs3",
     "name": "DokuJunkies",
-    "sha256": "58099628ef1418206cec1e00ddebee0ef66ff517222da32ed610ef93d12843a0"
+    "sha256": "c2f1eb4a6c8af1859849bb59c710a8b33b566f16fc0308d1ea619cad602ff5d8"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "fileHash": "sha256-a2bc31b1f779429affbb19da9274d18d2b4fb3ff323dda676a934b36e65f8a0c",
+    "fileHash": "sha256-b72c241779ad228578afdd644693dcb1763786674541e2b499ae3b0546b1ca8f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 24607,
+    "fileSize": 33465,
     "status": 1,
     "language": "de",
     "authors": [
@@ -524,21 +524,21 @@
     "tvTypes": [
       "Documentary"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "DokuStreamsComProvider",
     "description": "Doku-Streams (doku-streams.com) \u2013 deutsches Doku-Streaming-Portal mit Kategorien (Geschichte, Politik, Gesellschaft, Kultur, Milit\u00e4r, Pers\u00f6nlichkeiten), Neuheiten-\u00dcbersicht und Suche. Die Dokumentationen spielen: jede Detailseite bettet ihren Film als YouTube-Player ein, der \u00fcber den mitgelieferten YoutubeExtractor abgespielt wird.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/DokuStreamsComProvider.cs3",
     "name": "Doku-Streams",
-    "sha256": "a2bc31b1f779429affbb19da9274d18d2b4fb3ff323dda676a934b36e65f8a0c"
+    "sha256": "b72c241779ad228578afdd644693dcb1763786674541e2b499ae3b0546b1ca8f"
   },
   {
     "iconUrl": "https://dokustreams.de/favicon.ico",
-    "fileHash": "sha256-4056ce510beef4d38b2bf6ffb3adf3943f25790de08b8f6b292f605593c121aa",
+    "fileHash": "sha256-e3ce3dbc9099b0bf9c5eeac6f3af79bb8d4773cbb39b01f6e174d5cbaa529d66",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 25936,
+    "fileSize": 34764,
     "status": 1,
     "language": "de",
     "authors": [
@@ -547,21 +547,21 @@
     "tvTypes": [
       "Documentary"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "DokuStreamsProvider",
     "description": "DokuStreams (dokustreams.de) \u2013 deutscher Dokumentations-Katalog (WordPress) mit Kategorien, Suche und Wiedergabe \u00fcber die in die Beitr\u00e4ge eingebetteten YouTube-Videos; einzelne Videos sind auf YouTube inzwischen nicht mehr verf\u00fcgbar und werden dann \u00fcbersprungen. Dokumentationen (deutsch).",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/DokuStreamsProvider.cs3",
     "name": "DokuStreams",
-    "sha256": "4056ce510beef4d38b2bf6ffb3adf3943f25790de08b8f6b292f605593c121aa"
+    "sha256": "e3ce3dbc9099b0bf9c5eeac6f3af79bb8d4773cbb39b01f6e174d5cbaa529d66"
   },
   {
     "iconUrl": "https://filmo.to/favicon.ico",
-    "fileHash": "sha256-c9df5181220786799d26a29f770306f53b67d8865155619fc6750b7c9fd5616b",
+    "fileHash": "sha256-299c8dd7708150e8e35f7a7554d15500bcf223dfd7304f331879ec081d6c7807",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 30196,
+    "fileSize": 39250,
     "status": 1,
     "language": "de",
     "authors": [
@@ -570,21 +570,21 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "FilmoProvider",
     "description": "Filmo (filmo.to) \u2013 deutscher Film-Katalog mit Kategorien, Suche und echter Wiedergabe: die Hoster-Links einer Filmseite (z. B. VOE) werden \u00fcber den Stream-Endpunkt /n der Seite aufgel\u00f6st und an die eingebauten Extractor \u00fcbergeben. Filme (deutsch).",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/FilmoProvider.cs3",
     "name": "Filmo",
-    "sha256": "c9df5181220786799d26a29f770306f53b67d8865155619fc6750b7c9fd5616b"
+    "sha256": "299c8dd7708150e8e35f7a7554d15500bcf223dfd7304f331879ec081d6c7807"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "fileHash": "sha256-22027766fe05fc495d7746a627057f5cd54ab4fe4434db5a1034618f54c2a78b",
+    "fileHash": "sha256-7459ead9a0e7200cf4af1729b988cfe3642317a3a4179aa57e7523498b073150",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 42496,
+    "fileSize": 46587,
     "status": 1,
     "language": "de",
     "authors": [
@@ -594,21 +594,21 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "FilmFrei24Provider",
     "description": "FilmFrei24 (filmfrei24.com) \u2013 deutsches Film- und Serienportal (981 Filme, 55 Serien) mit Genre-Kategorien, Suche, Staffeln/Folgen und echter Wiedergabe. Katalog, Suche, Episodenlisten und die Wiedergabe-Quelle kommen aus der offenen JSON-Schnittstelle der Seite (beta/api.php); die Filme und Folgen werden als direkte MP4-Datei abgespielt. Filme und Serien (deutsch).",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/FilmFrei24Provider.cs3",
     "name": "FilmFrei24",
-    "sha256": "22027766fe05fc495d7746a627057f5cd54ab4fe4434db5a1034618f54c2a78b"
+    "sha256": "7459ead9a0e7200cf4af1729b988cfe3642317a3a4179aa57e7523498b073150"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "fileHash": "sha256-b584822aa3d51533c2e6de6236d0774594bab0c86fe62c15bf2da9737ebb3433",
+    "fileHash": "sha256-71b92c0fea432c7db1b32425b7eeeb289d7bfdbccd06576c845c5c0c4331d4e3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 32630,
+    "fileSize": 36708,
     "status": 1,
     "language": "de",
     "authors": [
@@ -617,21 +617,21 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "KellerKinoProvider",
     "description": "Kellerkino (kellerkino.com) \u2013 deutscher Film-Katalog mit Kategorien (Action, Kom\u00f6die, Drama, Horror, Thriller), Filmarchiv, A\u2013Z-\u00dcbersicht und Suche \u00fcber die offene WordPress-Suche der Seite. Die Wiedergabe erfolgt nicht \u00fcber einen eigenen Stream der Seite, sondern \u00fcber die Hoster-Einbettungen jeder Filmseite (u. a. Streamtape, LuluStream, Voe, Doodstream); diese Links werden an die in CloudStream eingebauten Extractor weitergegeben. Ein Film, dessen Seite nur Hoster ohne eingebauten Extractor einbettet, bleibt ohne Quelle. Filme (deutsch).",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/KellerKinoProvider.cs3",
     "name": "KellerKino",
-    "sha256": "b584822aa3d51533c2e6de6236d0774594bab0c86fe62c15bf2da9737ebb3433"
+    "sha256": "71b92c0fea432c7db1b32425b7eeeb289d7bfdbccd06576c845c5c0c4331d4e3"
   },
   {
     "iconUrl": "https://avatars.githubusercontent.com/u/85038324?v=4",
-    "fileHash": "sha256-71d950b47eea941d8c01c4ed831917098838c7539830bf6f58c808a1b46f6841",
+    "fileHash": "sha256-30e63cb7e8ab3e184b0f3b936f714ac17bf5d0494e63cf293db3b62716ac7418",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/dcenhance/dcext",
-    "fileSize": 32555,
+    "fileSize": 36677,
     "status": 1,
     "language": "de",
     "authors": [
@@ -640,13 +640,36 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
-    "versionCode": 1,
-    "versionInt": 1,
+    "version": 2,
+    "versionCode": 2,
+    "versionInt": 2,
     "internalName": "NetzkinoProvider",
     "description": "Netzkino (netzkino.de) \u2013 deutsches, kostenloses Filmportal (AVOD) mit Genre-Kategorien, Suche und echter Wiedergabe. Katalog, Suche und Filmdetails kommen aus der offenen GraphQL-API der Seite (data.netzkino.de); jede Filmseite liefert eine direkte MP4- bzw. HLS-Quelle, die ohne Anmeldung abgespielt wird. Einzelne Titel sind nur mit dem kostenpflichtigen \u00bbNetzkino Plus\u00ab verf\u00fcgbar: sie tragen keine freie Quelle (DRM) und werden deshalb nicht aufgel\u00f6st.",
     "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/NetzkinoProvider.cs3",
     "name": "Netzkino",
-    "sha256": "71d950b47eea941d8c01c4ed831917098838c7539830bf6f58c808a1b46f6841"
+    "sha256": "30e63cb7e8ab3e184b0f3b936f714ac17bf5d0494e63cf293db3b62716ac7418"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=music.youtube.com&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/dcenhance/dcext",
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "DC Enhancements"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 2,
+    "internalName": "YouTubeMusicProvider",
+    "name": "YouTube Music",
+    "description": "Find songs by title or artist and browse genres. Playback requires YouTube access and a compatible player; sign-in may be required.",
+    "versionCode": 2,
+    "versionInt": 2,
+    "url": "https://raw.githubusercontent.com/dcenhance/dcext/dev/plugins/YouTubeMusicProvider.cs3",
+    "fileSize": 42431,
+    "sha256": "6bd0719f72417a3f303bb9b8667ce4150161c6a0bba7868a8c0839d41d268c23",
+    "fileHash": "sha256-6bd0719f72417a3f303bb9b8667ce4150161c6a0bba7868a8c0839d41d268c23"
   }
 ]
